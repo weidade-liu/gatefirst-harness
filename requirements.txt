@@ -1,0 +1,2 @@
+# GateFirst serve.py is standard-library only (own RFC 6455 transport,
+# urllib model client) as of 2026-12-26 — no third-party packages needed.

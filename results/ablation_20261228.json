@@ -1,0 +1,1611 @@
+{
+  "date": "2026-12-28",
+  "evidence": "self-built toy tasks (8; 2 per discipline), analytic simulators; NOT the official PLE dev set, no official scores",
+  "budget_definition": "max repair steps after initial proposal; iterations = simulate/verify calls actually used (cost proxy); full = until pass or operator exhausted",
+  "verify_on": {
+    "0": {
+      "mean_score": 0.0917,
+      "hard_gate_pass": "0/8",
+      "hard_gate_pass_rate": 0.0,
+      "mean_iterations": 1.0,
+      "total_iterations_cost_proxy": 8,
+      "failure_breakdown": {
+        "stress": 2,
+        "deflection": 2,
+        "voltage_drop": 2,
+        "ampacity": 2,
+        "heat_removal": 2,
+        "bearing": 2,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "section": "IPE200"
+          },
+          "violations": [
+            "stress: stress_mpa=1029.3361 violates <= 275",
+            "deflection: deflection_mm=343.112 violates <= 22.2"
+          ]
+        },
+        {
+          "task": "beam_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "section": "IPE200"
+          },
+          "violations": [
+            "stress: stress_mpa=2593.9269 violates <= 275",
+            "deflection: deflection_mm=1945.4452 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "area_mm2": 16
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=9.2069 violates <= 3.0",
+            "ampacity: ampacity_a=58.0583 violates >= 225.0"
+          ]
+        },
+        {
+          "task": "cable_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "area_mm2": 16
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=27.2798 violates <= 3.0",
+            "ampacity: ampacity_a=58.0583 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.08
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.08
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "width_m": 1.2
+          },
+          "violations": [
+            "bearing: bearing_kpa=625.0 violates <= 180"
+          ]
+        },
+        {
+          "task": "footing_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "width_m": 1.2
+          },
+          "violations": [
+            "bearing: bearing_kpa=1666.6667 violates <= 150",
+            "settlement: settlement_mm=91.0 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "1": {
+      "mean_score": 0.0917,
+      "hard_gate_pass": "0/8",
+      "hard_gate_pass_rate": 0.0,
+      "mean_iterations": 2.0,
+      "total_iterations_cost_proxy": 16,
+      "failure_breakdown": {
+        "stress": 2,
+        "deflection": 2,
+        "voltage_drop": 2,
+        "ampacity": 2,
+        "heat_removal": 2,
+        "bearing": 2,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "section": "IPE270"
+          },
+          "violations": [
+            "stress: stress_mpa=466.3212 violates <= 275",
+            "deflection: deflection_mm=115.141 violates <= 22.2"
+          ]
+        },
+        {
+          "task": "beam_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "section": "IPE270"
+          },
+          "violations": [
+            "stress: stress_mpa=1175.1295 violates <= 275",
+            "deflection: deflection_mm=652.8497 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "area_mm2": 25
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=5.8924 violates <= 3.0",
+            "ampacity: ampacity_a=75.8851 violates >= 225.0"
+          ]
+        },
+        {
+          "task": "cable_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "area_mm2": 25
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=17.4591 violates <= 3.0",
+            "ampacity: ampacity_a=75.8851 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "flow_kg_s": 2.8,
+            "diameter_m": 0.0944
+          },
+          "violations": [
+            "heat_removal: heat_kw=70.3248 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "flow_kg_s": 2.8,
+            "diameter_m": 0.0944
+          },
+          "violations": [
+            "heat_removal: heat_kw=70.3248 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "width_m": 1.5
+          },
+          "violations": [
+            "bearing: bearing_kpa=400.0 violates <= 180"
+          ]
+        },
+        {
+          "task": "footing_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "width_m": 1.5
+          },
+          "violations": [
+            "bearing: bearing_kpa=1066.6667 violates <= 150",
+            "settlement: settlement_mm=72.8 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "mean_score": 0.0917,
+      "hard_gate_pass": "0/8",
+      "hard_gate_pass_rate": 0.0,
+      "mean_iterations": 3.0,
+      "total_iterations_cost_proxy": 24,
+      "failure_breakdown": {
+        "stress": 2,
+        "deflection": 2,
+        "voltage_drop": 2,
+        "ampacity": 2,
+        "heat_removal": 2,
+        "bearing": 2,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "section": "IPE330"
+          },
+          "violations": [
+            "stress: stress_mpa=280.3738 violates <= 275",
+            "deflection: deflection_mm=56.6412 violates <= 22.2"
+          ]
+        },
+        {
+          "task": "beam_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "section": "IPE330"
+          },
+          "violations": [
+            "stress: stress_mpa=706.5421 violates <= 275",
+            "deflection: deflection_mm=321.1555 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "area_mm2": 35
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=4.2089 violates <= 3.0",
+            "ampacity: ampacity_a=92.861 violates >= 225.0"
+          ]
+        },
+        {
+          "task": "cable_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "area_mm2": 35
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=12.4708 violates <= 3.0",
+            "ampacity: ampacity_a=92.861 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "flow_kg_s": 3.92,
+            "diameter_m": 0.1114
+          },
+          "violations": [
+            "heat_removal: heat_kw=98.4547 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "flow_kg_s": 3.92,
+            "diameter_m": 0.1114
+          },
+          "violations": [
+            "heat_removal: heat_kw=98.4547 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "width_m": 1.8
+          },
+          "violations": [
+            "bearing: bearing_kpa=277.7778 violates <= 180"
+          ]
+        },
+        {
+          "task": "footing_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "width_m": 1.8
+          },
+          "violations": [
+            "bearing: bearing_kpa=740.7407 violates <= 150",
+            "settlement: settlement_mm=60.6667 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "mean_score": 0.1417,
+      "hard_gate_pass": "0/8",
+      "hard_gate_pass_rate": 0.0,
+      "mean_iterations": 4.0,
+      "total_iterations_cost_proxy": 32,
+      "failure_breakdown": {
+        "deflection": 2,
+        "stress": 1,
+        "ampacity": 2,
+        "voltage_drop": 1,
+        "heat_removal": 2,
+        "bearing": 2,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "section": "IPE400"
+          },
+          "violations": [
+            "deflection: deflection_mm=28.8226 violates <= 22.2"
+          ]
+        },
+        {
+          "task": "beam_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "section": "IPE400"
+          },
+          "violations": [
+            "stress: stress_mpa=435.7977 violates <= 275",
+            "deflection: deflection_mm=163.4241 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "area_mm2": 50
+          },
+          "violations": [
+            "ampacity: ampacity_a=115.0204 violates >= 225.0"
+          ]
+        },
+        {
+          "task": "cable_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "area_mm2": 50
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=8.7295 violates <= 3.0",
+            "ampacity: ampacity_a=115.0204 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "flow_kg_s": 5.488,
+            "diameter_m": 0.1315
+          },
+          "violations": [
+            "heat_removal: heat_kw=137.8366 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "flow_kg_s": 5.488,
+            "diameter_m": 0.1315
+          },
+          "violations": [
+            "heat_removal: heat_kw=137.8366 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "width_m": 2.1
+          },
+          "violations": [
+            "bearing: bearing_kpa=204.0816 violates <= 180"
+          ]
+        },
+        {
+          "task": "footing_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "width_m": 2.1
+          },
+          "violations": [
+            "bearing: bearing_kpa=544.2177 violates <= 150",
+            "settlement: settlement_mm=52.0 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "mean_score": 0.3667,
+      "hard_gate_pass": "2/8",
+      "hard_gate_pass_rate": 0.25,
+      "mean_iterations": 5.75,
+      "total_iterations_cost_proxy": 46,
+      "failure_breakdown": {
+        "deflection": 1,
+        "ampacity": 2,
+        "voltage_drop": 1,
+        "heat_removal": 2,
+        "bearing": 1,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 1.0,
+          "hard_pass": true,
+          "iterations": 5,
+          "final_design": {
+            "section": "IPE500"
+          },
+          "violations": []
+        },
+        {
+          "task": "beam_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "section": "IPE600"
+          },
+          "violations": [
+            "deflection: deflection_mm=41.0513 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "area_mm2": 95
+          },
+          "violations": [
+            "ampacity: ampacity_a=169.0545 violates >= 225.0"
+          ]
+        },
+        {
+          "task": "cable_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "area_mm2": 95
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=4.5945 violates <= 3.0",
+            "ampacity: ampacity_a=169.0545 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "flow_kg_s": 10.756,
+            "diameter_m": 0.1831
+          },
+          "violations": [
+            "heat_removal: heat_kw=270.1477 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "flow_kg_s": 10.756,
+            "diameter_m": 0.1831
+          },
+          "violations": [
+            "heat_removal: heat_kw=270.1477 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 1.0,
+          "hard_pass": true,
+          "iterations": 5,
+          "final_design": {
+            "width_m": 2.4
+          },
+          "violations": []
+        },
+        {
+          "task": "footing_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "width_m": 2.7
+          },
+          "violations": [
+            "bearing: bearing_kpa=329.2181 violates <= 150",
+            "settlement: settlement_mm=40.4444 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "mean_score": 0.6752,
+      "hard_gate_pass": "5/8",
+      "hard_gate_pass_rate": 0.625,
+      "mean_iterations": 7.88,
+      "total_iterations_cost_proxy": 63,
+      "failure_breakdown": {
+        "deflection": 1,
+        "ampacity": 1,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 1.0,
+          "hard_pass": true,
+          "iterations": 5,
+          "final_design": {
+            "section": "IPE500"
+          },
+          "violations": []
+        },
+        {
+          "task": "beam_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "section": "IPE600"
+          },
+          "violations": [
+            "deflection: deflection_mm=41.0513 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 1.0,
+          "hard_pass": true,
+          "iterations": 9,
+          "final_design": {
+            "area_mm2": 185
+          },
+          "violations": []
+        },
+        {
+          "task": "cable_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 10,
+          "final_design": {
+            "area_mm2": 240
+          },
+          "violations": [
+            "ampacity: ampacity_a=294.7945 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.9091,
+          "hard_pass": true,
+          "iterations": 7,
+          "final_design": {
+            "flow_kg_s": 15.058,
+            "diameter_m": 0.2161
+          },
+          "violations": []
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.8926,
+          "hard_pass": true,
+          "iterations": 10,
+          "final_design": {
+            "flow_kg_s": 41.318,
+            "diameter_m": 0.3551
+          },
+          "violations": []
+        },
+        {
+          "task": "footing_1",
+          "score": 1.0,
+          "hard_pass": true,
+          "iterations": 5,
+          "final_design": {
+            "width_m": 2.4
+          },
+          "violations": []
+        },
+        {
+          "task": "footing_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 11,
+          "final_design": {
+            "width_m": 4.2
+          },
+          "violations": [
+            "settlement: settlement_mm=26.0 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "full": {
+      "mean_score": 0.7752,
+      "hard_gate_pass": "6/8",
+      "hard_gate_pass_rate": 0.75,
+      "mean_iterations": 8.0,
+      "total_iterations_cost_proxy": 64,
+      "failure_breakdown": {
+        "deflection": 1,
+        "ampacity": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 1.0,
+          "hard_pass": true,
+          "iterations": 5,
+          "final_design": {
+            "section": "IPE500"
+          },
+          "violations": []
+        },
+        {
+          "task": "beam_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "section": "IPE600"
+          },
+          "violations": [
+            "deflection: deflection_mm=41.0513 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 1.0,
+          "hard_pass": true,
+          "iterations": 9,
+          "final_design": {
+            "area_mm2": 185
+          },
+          "violations": []
+        },
+        {
+          "task": "cable_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 10,
+          "final_design": {
+            "area_mm2": 240
+          },
+          "violations": [
+            "ampacity: ampacity_a=294.7945 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.9091,
+          "hard_pass": true,
+          "iterations": 7,
+          "final_design": {
+            "flow_kg_s": 15.058,
+            "diameter_m": 0.2161
+          },
+          "violations": []
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.8926,
+          "hard_pass": true,
+          "iterations": 10,
+          "final_design": {
+            "flow_kg_s": 41.318,
+            "diameter_m": 0.3551
+          },
+          "violations": []
+        },
+        {
+          "task": "footing_1",
+          "score": 1.0,
+          "hard_pass": true,
+          "iterations": 5,
+          "final_design": {
+            "width_m": 2.4
+          },
+          "violations": []
+        },
+        {
+          "task": "footing_2",
+          "score": 1.0,
+          "hard_pass": true,
+          "iterations": 12,
+          "final_design": {
+            "width_m": 4.5
+          },
+          "violations": []
+        }
+      ]
+    }
+  },
+  "verify_off_blind": {
+    "0": {
+      "mean_score": 0.0917,
+      "hard_gate_pass": "0/8",
+      "hard_gate_pass_rate": 0.0,
+      "mean_iterations": 1.0,
+      "total_iterations_cost_proxy": 8,
+      "failure_breakdown": {
+        "stress": 2,
+        "deflection": 2,
+        "voltage_drop": 2,
+        "ampacity": 2,
+        "heat_removal": 2,
+        "bearing": 2,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "section": "IPE200"
+          },
+          "violations": [
+            "stress: stress_mpa=1029.3361 violates <= 275",
+            "deflection: deflection_mm=343.112 violates <= 22.2"
+          ]
+        },
+        {
+          "task": "beam_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "section": "IPE200"
+          },
+          "violations": [
+            "stress: stress_mpa=2593.9269 violates <= 275",
+            "deflection: deflection_mm=1945.4452 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "area_mm2": 16
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=9.2069 violates <= 3.0",
+            "ampacity: ampacity_a=58.0583 violates >= 225.0"
+          ]
+        },
+        {
+          "task": "cable_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "area_mm2": 16
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=27.2798 violates <= 3.0",
+            "ampacity: ampacity_a=58.0583 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.08
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.08
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "width_m": 1.2
+          },
+          "violations": [
+            "bearing: bearing_kpa=625.0 violates <= 180"
+          ]
+        },
+        {
+          "task": "footing_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 1,
+          "final_design": {
+            "width_m": 1.2
+          },
+          "violations": [
+            "bearing: bearing_kpa=1666.6667 violates <= 150",
+            "settlement: settlement_mm=91.0 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "1": {
+      "mean_score": 0.0917,
+      "hard_gate_pass": "0/8",
+      "hard_gate_pass_rate": 0.0,
+      "mean_iterations": 2.0,
+      "total_iterations_cost_proxy": 16,
+      "failure_breakdown": {
+        "stress": 2,
+        "deflection": 2,
+        "voltage_drop": 2,
+        "ampacity": 2,
+        "heat_removal": 2,
+        "bearing": 2,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "section": "IPE270"
+          },
+          "violations": [
+            "stress: stress_mpa=466.3212 violates <= 275",
+            "deflection: deflection_mm=115.141 violates <= 22.2"
+          ]
+        },
+        {
+          "task": "beam_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "section": "IPE270"
+          },
+          "violations": [
+            "stress: stress_mpa=1175.1295 violates <= 275",
+            "deflection: deflection_mm=652.8497 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "area_mm2": 25
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=5.8924 violates <= 3.0",
+            "ampacity: ampacity_a=75.8851 violates >= 225.0"
+          ]
+        },
+        {
+          "task": "cable_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "area_mm2": 25
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=17.4591 violates <= 3.0",
+            "ampacity: ampacity_a=75.8851 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.1
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.1
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "width_m": 1.5
+          },
+          "violations": [
+            "bearing: bearing_kpa=400.0 violates <= 180"
+          ]
+        },
+        {
+          "task": "footing_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 2,
+          "final_design": {
+            "width_m": 1.5
+          },
+          "violations": [
+            "bearing: bearing_kpa=1066.6667 violates <= 150",
+            "settlement: settlement_mm=72.8 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "2": {
+      "mean_score": 0.0917,
+      "hard_gate_pass": "0/8",
+      "hard_gate_pass_rate": 0.0,
+      "mean_iterations": 3.0,
+      "total_iterations_cost_proxy": 24,
+      "failure_breakdown": {
+        "stress": 2,
+        "deflection": 2,
+        "voltage_drop": 2,
+        "ampacity": 2,
+        "heat_removal": 2,
+        "bearing": 2,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "section": "IPE330"
+          },
+          "violations": [
+            "stress: stress_mpa=280.3738 violates <= 275",
+            "deflection: deflection_mm=56.6412 violates <= 22.2"
+          ]
+        },
+        {
+          "task": "beam_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "section": "IPE330"
+          },
+          "violations": [
+            "stress: stress_mpa=706.5421 violates <= 275",
+            "deflection: deflection_mm=321.1555 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "area_mm2": 35
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=4.2089 violates <= 3.0",
+            "ampacity: ampacity_a=92.861 violates >= 225.0"
+          ]
+        },
+        {
+          "task": "cable_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "area_mm2": 35
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=12.4708 violates <= 3.0",
+            "ampacity: ampacity_a=92.861 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.125
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.125
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "width_m": 1.8
+          },
+          "violations": [
+            "bearing: bearing_kpa=277.7778 violates <= 180"
+          ]
+        },
+        {
+          "task": "footing_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 3,
+          "final_design": {
+            "width_m": 1.8
+          },
+          "violations": [
+            "bearing: bearing_kpa=740.7407 violates <= 150",
+            "settlement: settlement_mm=60.6667 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "3": {
+      "mean_score": 0.1417,
+      "hard_gate_pass": "0/8",
+      "hard_gate_pass_rate": 0.0,
+      "mean_iterations": 4.0,
+      "total_iterations_cost_proxy": 32,
+      "failure_breakdown": {
+        "deflection": 2,
+        "stress": 1,
+        "ampacity": 2,
+        "voltage_drop": 1,
+        "heat_removal": 2,
+        "bearing": 2,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "section": "IPE400"
+          },
+          "violations": [
+            "deflection: deflection_mm=28.8226 violates <= 22.2"
+          ]
+        },
+        {
+          "task": "beam_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "section": "IPE400"
+          },
+          "violations": [
+            "stress: stress_mpa=435.7977 violates <= 275",
+            "deflection: deflection_mm=163.4241 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "area_mm2": 50
+          },
+          "violations": [
+            "ampacity: ampacity_a=115.0204 violates >= 225.0"
+          ]
+        },
+        {
+          "task": "cable_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "area_mm2": 50
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=8.7295 violates <= 3.0",
+            "ampacity: ampacity_a=115.0204 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.1562
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.1562
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "width_m": 2.1
+          },
+          "violations": [
+            "bearing: bearing_kpa=204.0816 violates <= 180"
+          ]
+        },
+        {
+          "task": "footing_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 4,
+          "final_design": {
+            "width_m": 2.1
+          },
+          "violations": [
+            "bearing: bearing_kpa=544.2177 violates <= 150",
+            "settlement: settlement_mm=52.0 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "5": {
+      "mean_score": 0.3317,
+      "hard_gate_pass": "2/8",
+      "hard_gate_pass_rate": 0.25,
+      "mean_iterations": 6.0,
+      "total_iterations_cost_proxy": 48,
+      "failure_breakdown": {
+        "deflection": 1,
+        "ampacity": 2,
+        "voltage_drop": 1,
+        "heat_removal": 2,
+        "bearing": 1,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 0.8461,
+          "hard_pass": true,
+          "iterations": 6,
+          "final_design": {
+            "section": "IPE600"
+          },
+          "violations": []
+        },
+        {
+          "task": "beam_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "section": "IPE600"
+          },
+          "violations": [
+            "deflection: deflection_mm=41.0513 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "area_mm2": 95
+          },
+          "violations": [
+            "ampacity: ampacity_a=169.0545 violates >= 225.0"
+          ]
+        },
+        {
+          "task": "cable_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "area_mm2": 95
+          },
+          "violations": [
+            "voltage_drop: vdrop_pct=4.5945 violates <= 3.0",
+            "ampacity: ampacity_a=169.0545 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.2441
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.2441
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 0.8741,
+          "hard_pass": true,
+          "iterations": 6,
+          "final_design": {
+            "width_m": 2.7
+          },
+          "violations": []
+        },
+        {
+          "task": "footing_2",
+          "score": 0.0,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "width_m": 2.7
+          },
+          "violations": [
+            "bearing: bearing_kpa=329.2181 violates <= 150",
+            "settlement: settlement_mm=40.4444 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "10": {
+      "mean_score": 0.4297,
+      "hard_gate_pass": "3/8",
+      "hard_gate_pass_rate": 0.375,
+      "mean_iterations": 9.25,
+      "total_iterations_cost_proxy": 74,
+      "failure_breakdown": {
+        "deflection": 1,
+        "ampacity": 1,
+        "heat_removal": 2,
+        "settlement": 1
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 0.8461,
+          "hard_pass": true,
+          "iterations": 6,
+          "final_design": {
+            "section": "IPE600"
+          },
+          "violations": []
+        },
+        {
+          "task": "beam_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "section": "IPE600"
+          },
+          "violations": [
+            "deflection: deflection_mm=41.0513 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.8625,
+          "hard_pass": true,
+          "iterations": 10,
+          "final_design": {
+            "area_mm2": 240
+          },
+          "violations": []
+        },
+        {
+          "task": "cable_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 10,
+          "final_design": {
+            "area_mm2": 240
+          },
+          "violations": [
+            "ampacity: ampacity_a=294.7945 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 10,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.596
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 10,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.596
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 0.5959,
+          "hard_pass": true,
+          "iterations": 11,
+          "final_design": {
+            "width_m": 4.2
+          },
+          "violations": []
+        },
+        {
+          "task": "footing_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 11,
+          "final_design": {
+            "width_m": 4.2
+          },
+          "violations": [
+            "settlement: settlement_mm=26.0 violates <= 25"
+          ]
+        }
+      ]
+    },
+    "full": {
+      "mean_score": 0.4844,
+      "hard_gate_pass": "4/8",
+      "hard_gate_pass_rate": 0.5,
+      "mean_iterations": 10.75,
+      "total_iterations_cost_proxy": 86,
+      "failure_breakdown": {
+        "deflection": 1,
+        "ampacity": 1,
+        "heat_removal": 2
+      },
+      "per_task": [
+        {
+          "task": "beam_1",
+          "score": 0.8461,
+          "hard_pass": true,
+          "iterations": 6,
+          "final_design": {
+            "section": "IPE600"
+          },
+          "violations": []
+        },
+        {
+          "task": "beam_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 6,
+          "final_design": {
+            "section": "IPE600"
+          },
+          "violations": [
+            "deflection: deflection_mm=41.0513 violates <= 33.3"
+          ]
+        },
+        {
+          "task": "cable_1",
+          "score": 0.8625,
+          "hard_pass": true,
+          "iterations": 10,
+          "final_design": {
+            "area_mm2": 240
+          },
+          "violations": []
+        },
+        {
+          "task": "cable_2",
+          "score": 0.2,
+          "hard_pass": false,
+          "iterations": 10,
+          "final_design": {
+            "area_mm2": 240
+          },
+          "violations": [
+            "ampacity: ampacity_a=294.7945 violates >= 400.0"
+          ]
+        },
+        {
+          "task": "cooling_1",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 10,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.596
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 300"
+          ]
+        },
+        {
+          "task": "cooling_2",
+          "score": 0.2667,
+          "hard_pass": false,
+          "iterations": 10,
+          "final_design": {
+            "flow_kg_s": 2.0,
+            "diameter_m": 0.596
+          },
+          "violations": [
+            "heat_removal: heat_kw=50.232 violates >= 800"
+          ]
+        },
+        {
+          "task": "footing_1",
+          "score": 0.496,
+          "hard_pass": true,
+          "iterations": 17,
+          "final_design": {
+            "width_m": 6.0
+          },
+          "violations": []
+        },
+        {
+          "task": "footing_2",
+          "score": 0.7375,
+          "hard_pass": true,
+          "iterations": 17,
+          "final_design": {
+            "width_m": 6.0
+          },
+          "violations": []
+        }
+      ]
+    }
+  }
+}

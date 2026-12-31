@@ -1,0 +1,29 @@
+{
+  "id": "cable_1",
+  "kind": "cable",
+  "discipline": "electrical",
+  "prompt": "Size copper feeder, 180 A, 120 m, 400 V.",
+  "params": {
+    "current_a": 180,
+    "length_m": 120,
+    "voltage_v": 400,
+    "pf": 0.9,
+    "copper_cost_factor": 0.9
+  },
+  "gates": [
+    {
+      "name": "voltage_drop",
+      "metric": "vdrop_pct",
+      "op": "<=",
+      "limit": 3.0,
+      "hard": true
+    },
+    {
+      "name": "ampacity",
+      "metric": "ampacity_a",
+      "op": ">=",
+      "limit": 225.0,
+      "hard": true
+    }
+  ]
+}

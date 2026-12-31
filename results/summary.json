@@ -1,0 +1,190 @@
+{
+  "single": {
+    "mean_score": 0.0917,
+    "hard_gate_pass_rate": 0.0,
+    "mean_iterations": 1.0,
+    "per_task": [
+      {
+        "task": "beam_1",
+        "discipline": "structural",
+        "score": 0.0,
+        "hard_pass": false,
+        "iterations": 1,
+        "final_design": {
+          "section": "IPE200"
+        }
+      },
+      {
+        "task": "beam_2",
+        "discipline": "structural",
+        "score": 0.0,
+        "hard_pass": false,
+        "iterations": 1,
+        "final_design": {
+          "section": "IPE200"
+        }
+      },
+      {
+        "task": "cable_1",
+        "discipline": "electrical",
+        "score": 0.0,
+        "hard_pass": false,
+        "iterations": 1,
+        "final_design": {
+          "area_mm2": 16
+        }
+      },
+      {
+        "task": "cable_2",
+        "discipline": "electrical",
+        "score": 0.0,
+        "hard_pass": false,
+        "iterations": 1,
+        "final_design": {
+          "area_mm2": 16
+        }
+      },
+      {
+        "task": "cooling_1",
+        "discipline": "mechanical",
+        "score": 0.2667,
+        "hard_pass": false,
+        "iterations": 1,
+        "final_design": {
+          "flow_kg_s": 2.0,
+          "diameter_m": 0.08
+        }
+      },
+      {
+        "task": "cooling_2",
+        "discipline": "mechanical",
+        "score": 0.2667,
+        "hard_pass": false,
+        "iterations": 1,
+        "final_design": {
+          "flow_kg_s": 2.0,
+          "diameter_m": 0.08
+        }
+      },
+      {
+        "task": "footing_1",
+        "discipline": "civil",
+        "score": 0.2,
+        "hard_pass": false,
+        "iterations": 1,
+        "final_design": {
+          "width_m": 1.2
+        }
+      },
+      {
+        "task": "footing_2",
+        "discipline": "civil",
+        "score": 0.0,
+        "hard_pass": false,
+        "iterations": 1,
+        "final_design": {
+          "width_m": 1.2
+        }
+      }
+    ]
+  },
+  "repair": {
+    "mean_score": 0.7752,
+    "hard_gate_pass_rate": 0.75,
+    "mean_iterations": 8.0,
+    "per_task": [
+      {
+        "task": "beam_1",
+        "discipline": "structural",
+        "score": 1.0,
+        "hard_pass": true,
+        "iterations": 5,
+        "final_design": {
+          "section": "IPE500"
+        }
+      },
+      {
+        "task": "beam_2",
+        "discipline": "structural",
+        "score": 0.2,
+        "hard_pass": false,
+        "iterations": 6,
+        "final_design": {
+          "section": "IPE600"
+        }
+      },
+      {
+        "task": "cable_1",
+        "discipline": "electrical",
+        "score": 1.0,
+        "hard_pass": true,
+        "iterations": 9,
+        "final_design": {
+          "area_mm2": 185
+        }
+      },
+      {
+        "task": "cable_2",
+        "discipline": "electrical",
+        "score": 0.2,
+        "hard_pass": false,
+        "iterations": 10,
+        "final_design": {
+          "area_mm2": 240
+        }
+      },
+      {
+        "task": "cooling_1",
+        "discipline": "mechanical",
+        "score": 0.9091,
+        "hard_pass": true,
+        "iterations": 7,
+        "final_design": {
+          "flow_kg_s": 15.058,
+          "diameter_m": 0.2161
+        }
+      },
+      {
+        "task": "cooling_2",
+        "discipline": "mechanical",
+        "score": 0.8926,
+        "hard_pass": true,
+        "iterations": 10,
+        "final_design": {
+          "flow_kg_s": 41.318,
+          "diameter_m": 0.3551
+        }
+      },
+      {
+        "task": "footing_1",
+        "discipline": "civil",
+        "score": 1.0,
+        "hard_pass": true,
+        "iterations": 5,
+        "final_design": {
+          "width_m": 2.4
+        }
+      },
+      {
+        "task": "footing_2",
+        "discipline": "civil",
+        "score": 1.0,
+        "hard_pass": true,
+        "iterations": 12,
+        "final_design": {
+          "width_m": 4.5
+        }
+      }
+    ]
+  },
+  "single_shot_failure_breakdown": {
+    "stress": 2,
+    "deflection": 2,
+    "voltage_drop": 2,
+    "ampacity": 2,
+    "heat_removal": 2,
+    "bearing": 2,
+    "settlement": 1
+  },
+  "note": "Self-built toy tasks only; not official PLE dev-set results."
+}

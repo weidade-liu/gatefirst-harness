@@ -1,0 +1,29 @@
+{
+  "id": "cable_2",
+  "kind": "cable",
+  "discipline": "electrical",
+  "prompt": "Size copper feeder, 320 A, 200 m, 400 V.",
+  "params": {
+    "current_a": 320,
+    "length_m": 200,
+    "voltage_v": 400,
+    "pf": 0.9,
+    "copper_cost_factor": 0.9
+  },
+  "gates": [
+    {
+      "name": "voltage_drop",
+      "metric": "vdrop_pct",
+      "op": "<=",
+      "limit": 3.0,
+      "hard": true
+    },
+    {
+      "name": "ampacity",
+      "metric": "ampacity_a",
+      "op": ">=",
+      "limit": 400.0,
+      "hard": true
+    }
+  ]
+}

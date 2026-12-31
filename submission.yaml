@@ -1,0 +1,13 @@
+# Draft aligned to the official kit schema (kit/README.md in
+# google-research/ple @ 40357c967e22240509792623c54ffd4a61e044d3),
+# 2026-12-25. Validated by kit spec.load (kit validate core) OK 2026-12-25; `kit check` not yet run
+# (no Docker/uv on this machine). model_api is PROVISIONAL (2026-12-29
+# recommendation, final choice still to confirm): one of the twelve
+# google-cloud/<id> models in docs/models.md. Rationale in
+# docs/submission-checklist-20261229.md.
+name: gatefirst-harness
+model_api: google-cloud/claude-opus-5-5
+install: >-
+  uv venv --python 3.12 /opt/harness/venv
+  && uv pip install --python /opt/harness/venv/bin/python -r {src}/requirements.txt
+serve: /opt/harness/venv/bin/python {src}/serve.py

@@ -1,0 +1,36 @@
+{
+  "id": "cooling_2",
+  "kind": "cooling",
+  "discipline": "mechanical",
+  "prompt": "Cooling loop removing 800 kW, dt=6K, pipe run 300 m.",
+  "params": {
+    "dt_k": 6,
+    "pipe_length_m": 300,
+    "pump_eff": 0.7,
+    "elec_cost_per_kwh": 0.15,
+    "pipe_cost_factor": 40
+  },
+  "gates": [
+    {
+      "name": "heat_removal",
+      "metric": "heat_kw",
+      "op": ">=",
+      "limit": 800,
+      "hard": true
+    },
+    {
+      "name": "pressure_drop",
+      "metric": "pressure_drop_kpa",
+      "op": "<=",
+      "limit": 250,
+      "hard": true
+    },
+    {
+      "name": "velocity",
+      "metric": "velocity_m_s",
+      "op": "<=",
+      "limit": 3.0,
+      "hard": true
+    }
+  ]
+}

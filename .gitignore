@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+# Official PLE kit clone used for reference only; not part of this
+# submission repo and must not be committed (nested repo, third-party code).
+vendor/
+.env
+*.key

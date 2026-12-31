@@ -1,0 +1,28 @@
+{
+  "id": "footing_1",
+  "kind": "footing",
+  "discipline": "civil",
+  "prompt": "Spread footing, load 900 kN, allowable bearing 180 kPa.",
+  "params": {
+    "load_kn": 900,
+    "soil_E_mpa": 25,
+    "thickness_m": 0.6,
+    "concrete_cost_per_m3": 180
+  },
+  "gates": [
+    {
+      "name": "bearing",
+      "metric": "bearing_kpa",
+      "op": "<=",
+      "limit": 180,
+      "hard": true
+    },
+    {
+      "name": "settlement",
+      "metric": "settlement_mm",
+      "op": "<=",
+      "limit": 25,
+      "hard": true
+    }
+  ]
+}

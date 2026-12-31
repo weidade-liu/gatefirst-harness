@@ -1,0 +1,27 @@
+{
+  "id": "beam_1",
+  "kind": "beam",
+  "discipline": "structural",
+  "prompt": "Size a steel beam, span 8 m, uniform load 25 kN/m.",
+  "params": {
+    "span_m": 8,
+    "load_kn_m": 25,
+    "steel_cost_per_kg": 2.2
+  },
+  "gates": [
+    {
+      "name": "stress",
+      "metric": "stress_mpa",
+      "op": "<=",
+      "limit": 275,
+      "hard": true
+    },
+    {
+      "name": "deflection",
+      "metric": "deflection_mm",
+      "op": "<=",
+      "limit": 22.2,
+      "hard": true
+    }
+  ]
+}
